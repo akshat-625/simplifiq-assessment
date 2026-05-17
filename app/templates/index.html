@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Lead Intake Automation{% endblock %}
+
+{% block content %}
+  <section class="panel">
+    <div class="hero hero-compact">
+      <p class="eyebrow">Lead intake automation</p>
+      <h1>Capture a qualified lead in one clean form.</h1>
+      <p class="lede">A simple Jinja template for lead intake workflows, enrichment, and follow-up.</p>
+    </div>
+
+    <form class="lead-form" method="post" action="{{ url_for('lead.create_lead') }}">
+      <label>
+        Name
+        <input type="text" name="name" placeholder="Avery Johnson" required>
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" placeholder="avery@example.com" required>
+      </label>
+      <label>
+        Company Name
+        <input type="text" name="company_name" placeholder="Northstar Labs" required>
+      </label>
+      <label>
+        Company Website
+        <input type="url" name="company_website" placeholder="https://northstarlabs.com">
+      </label>
+      <label>
+        Industry
+        <input type="text" name="industry" placeholder="SaaS">
+      </label>
+      <button type="submit">Submit lead</button>
+    </form>
+  </section>
+{% endblock %}

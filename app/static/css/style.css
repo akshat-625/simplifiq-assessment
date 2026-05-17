@@ -1,0 +1,114 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe7;
+  --panel: #fffaf3;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --border: rgba(31, 41, 55, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: radial-gradient(circle at top, rgba(15, 118, 110, 0.08), transparent 32%), var(--bg);
+  color: var(--text);
+}
+
+.shell {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 56px 20px 80px;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  line-height: 0.95;
+  margin: 0 0 16px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font: 600 0.78rem/1.2 Arial, sans-serif;
+}
+
+.lede {
+  max-width: 58ch;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.panel {
+  margin-top: 40px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: rgba(255, 250, 243, 0.92);
+  box-shadow: 0 24px 70px rgba(31, 41, 55, 0.08);
+}
+
+.lead-form {
+  display: grid;
+  gap: 16px;
+}
+
+.lead-form label {
+  display: grid;
+  gap: 8px;
+  font: 600 0.95rem/1.2 Arial, sans-serif;
+}
+
+.lead-form input,
+.lead-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+}
+
+.lead-form button {
+  justify-self: start;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 999px;
+  font: 700 0.95rem/1 Arial, sans-serif;
+  color: white;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  cursor: pointer;
+}
+
+.messages {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.message {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.message-error {
+  border-color: rgba(153, 27, 27, 0.2);
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.message-success {
+  border-color: rgba(21, 128, 61, 0.2);
+  background: #f0fdf4;
+  color: #166534;
+}

@@ -1,0 +1,52 @@
+Folder PATH listing for volume Windows-SSD
+Volume serial number is BEEB-B9EA
+C:.
+¦   .env
+¦   project_structure.txt
+¦   README.md
+¦   requirements.txt
+¦   run.py
+¦   wsgi.py
+¦   
++---app
+¦   ¦   config.py
+¦   ¦   routes.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---services
+¦   ¦   ¦   email_service.py
+¦   ¦   ¦   enrichment_service.py
+¦   ¦   ¦   pdf_service.py
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           email_service.cpython-314.pyc
+¦   ¦           enrichment_service.cpython-314.pyc
+¦   ¦           pdf_service.cpython-314.pyc
+¦   ¦           __init__.cpython-314.pyc
+¦   ¦           
+¦   +---static
+¦   ¦   +---css
+¦   ¦   ¦       style.css
+¦   ¦   ¦       
+¦   ¦   +---js
+¦   ¦           main.js
+¦   ¦           
+¦   +---templates
+¦   ¦       base.html
+¦   ¦       index.html
+¦   ¦       
+¦   +---utils
+¦   ¦   ¦   validation.py
+¦   ¦   ¦   __init__.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           validation.cpython-314.pyc
+¦   ¦           __init__.cpython-314.pyc
+¦   ¦           
+¦   +---__pycache__
+¦           config.cpython-314.pyc
+¦           routes.cpython-314.pyc
+¦           __init__.cpython-314.pyc
+¦           
++---reports
