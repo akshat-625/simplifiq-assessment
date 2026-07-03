@@ -17,11 +17,13 @@
 - Requests
 - Gmail SMTP
 
+
 ## Setup
 
 1. Clone repository
+   
 2. Install dependencies:
-
+   
 pip install -r requirements.txt
 
 3. Create .env file
@@ -30,7 +32,7 @@ EMAIL_USER=your_email
 EMAIL_PASSWORD=your_app_password
 
 4. Run project
-
+   
 python run.py
 
 ## Workflow
