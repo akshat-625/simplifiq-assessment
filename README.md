@@ -34,6 +34,7 @@ python run.py
 ## Workflow
 
 User submits form
+
 → Lead validation
 → Website enrichment
 → Personalized insights generation
