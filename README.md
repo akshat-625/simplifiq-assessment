@@ -1,6 +1,7 @@
 # Simplifiq Lead Intake Automation
 
 ## Features
+
 - Lead capture form
 - Input validation
 - Website enrichment
@@ -9,6 +10,7 @@
 - Email delivery with PDF attachment
 
 ## Tech Stack
+
 - Flask
 - FPDF2
 - BeautifulSoup
@@ -18,7 +20,7 @@
 ## Setup
 
 1. Clone repository
-2. Install dependencies
+2. Install dependencies:
 
 pip install -r requirements.txt
 
